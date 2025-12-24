@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Simple Smart E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">Smart E-Commerce</h1>
+                <div class="header-right">
+                    <span id="welcomeUser" class="welcome-text"></span>
+                    <button id="logoutBtn" class="btn btn-logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Welcome Message -->
+        <div class="container">
+            <div id="welcomeMessage" class="welcome-banner"></div>
+        </div>
+
+        <!-- Carousel Section -->
+        <section class="carousel-section">
+            <div class="container">
+                <div class="carousel">
+                    <div class="carousel-inner" id="carouselInner">
+                        <!-- Images will be loaded here dynamically -->
+                    </div>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div id="productsGrid" class="products-grid">
+                    <!-- Products will be loaded here dynamically -->
+                </div>
+                <div id="loadingProducts" class="loading">Loading products...</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Smart E-Commerce. All rights reserved.</p>
+            <p>Built by <a style="color: #ffff;" href="https://www.linkedin.com/in/mohamed2-adel/">BnAdel</a></p>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>

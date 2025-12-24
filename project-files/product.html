@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Smart E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">Smart E-Commerce</h1>
+                <div class="header-right">
+                    <span id="welcomeUser" class="welcome-text"></span>
+                    <button id="logoutBtn" class="btn btn-logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <button id="backBtn" class="btn btn-secondary">← Back to Home</button>
+            
+            <div id="productDetails" class="product-details">
+                <!-- Product details will be loaded here -->
+            </div>
+            
+            <div id="loadingProduct" class="loading">Loading product details...</div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Smart E-Commerce. All rights reserved.</p>
+            <p>Built by <a style="color: #ffff;" href="https://www.linkedin.com/in/mohamed2-adel/">BnAdel</a></p>
+        </div>
+    </footer>
+
+    <script src="product.js"></script>
+</body>
+</html>
